@@ -11,14 +11,7 @@ Our analysis began with data from the North Dakota Monthly Production Report Ind
 
 To model decline behavior, we chose the hyperbolic decline model which captures gradual slowdowns typical of unconventional wells. This model accounts for a higher initial drop-off followed by a more stable production period than exponential decline, making it well-suited for the Bakken's shale oil formations. The hyperbolic equation relies on three parameters: an estimated initial production rate, an initial decline rate, and a b-factor, which governs how decline slows over time. We fit this model to each well's monthly production data and derived these parameters for each well that has at least five months of production.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
