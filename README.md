@@ -3,6 +3,8 @@
 Published: 2025-02-12
 Medium: [https://medium.com/@kyle-t-jones/decline-curve-analysis-for-oil-gas-wells-in-the-bakken-formation-in-north-dakota-ce4cbccb91e8](https://medium.com/@kyle-t-jones/decline-curve-analysis-for-oil-gas-wells-in-the-bakken-formation-in-north-dakota-ce4cbccb91e8)
 
+Data: [North Dakota well-month sample](https://github.com/kylejones200/datasets/tree/main/oil-gas/nd-production-well-sample) in kylejones200/datasets, built from the NDIC monthly production reports.
+
 ## Business context
 
 Decline curve analysis is a technique in petroleum engineering used to predict how wells will produce over time. This approach helps operators and investors understand which companies are managing their assets most effectively. Using publicly available production data from the State of North Dakota, we can fit mathematical models to well output and rank operators based on their long-term production potential.

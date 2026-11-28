@@ -6,13 +6,21 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+# North Dakota well-month sample (kylejones200/datasets, oil-gas/nd-production-well-sample)
+DATA_URL = (
+    "https://raw.githubusercontent.com/kylejones200/datasets/main/"
+    "oil-gas/nd-production-well-sample/nd_well_sample.parquet"
+)
+
 
 def notebook_step_001() -> None:
-    pd.read_csv("data/bakken/combinedfile.csv")
+    global df
+    df = pd.read_parquet(DATA_URL)
 
 
 def notebook_step_002() -> None:
-    df[df["County"] == "MCK"]
+    global d
+    d = df[df["County"] == "MCK"]
 
 
 def notebook_step_003() -> None:
@@ -24,7 +32,7 @@ def notebook_step_004() -> None:
 
 
 def notebook_step_005() -> None:
-    d.to_csv("data/bakken/MCK.csv")
+    d.to_csv("MCK.csv")
 
 
 def notebook_step_006() -> None:
